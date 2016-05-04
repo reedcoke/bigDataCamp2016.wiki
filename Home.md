@@ -6,8 +6,8 @@ This wiki is meant to give a high-level description of the sample tasks possible
 
 The following tasks have examples in this repo:
 
-  * [Word counts and summary statistics](#1.-Word-Counts-and-Summary-Statistics#)
-  * [Named entity recognition](#2.-Named-Entity-Recognition)
-  * [Sentiment analysis](#3.-Sentiment-Analysis)
-  * [Topic modeling](#4.-Topic-Modeling)
-  * [Word embeddings](#5.-Word-Embeddings)
+  * [Word counts and summary statistics](./1.-Word-Counts-and-Summary-Statistics#)
+  * [Named entity recognition](./2.-Named-Entity-Recognition)
+  * [Sentiment analysis](./3.-Sentiment-Analysis)
+  * [Topic modeling](./4.-Topic-Modeling)
+  * [Word embeddings](./5.-Word-Embeddings)
